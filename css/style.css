@@ -659,6 +659,12 @@ button:focus-visible {
         animation-duration: 0.01ms !important;
     }
 }
+
 .style-two{
 color: red;
 }
+
+.style-one{
+color: blue;
+}
+
