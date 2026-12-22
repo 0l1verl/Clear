@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мои заявки | Clear House</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="header__logo" href="index.html">Clear House</a>
+
+        <nav class="header__nav" aria-label="Основная навигация">
+            <a class="header__link" href="index.html">Главная</a>
+            <a class="header__link" href="register.html">Регистрация</a>
+            <a class="header__link" href="login.html">Вход</a>
+            <a class="header__link header__link--active" href="orders.html">Мои заявки</a>
+            <a class="header__link" href="create.html">Новая заявка</a>
+            <a class="header__link" href="admin.html">Администратор</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="orders">
+            <div class="orders__heading">
+                <div>
+                    <h1 class="orders__title">Мои заявки</h1>
+                    <p class="orders__text">Здесь можно посмотреть состояние заказов на уборку.</p>
+                </div>
+                <a class="button" href="create.html">Новая заявка</a>
+            </div>
+
+            <div class="orders__list">
+                <article class="order-card">
+                    <div class="order-card__heading">
+                        <h2 class="order-card__title">Заявка №1001</h2>
+                        <span class="status status--new">Новая</span>
+                    </div>
+                    <p class="order-card__field"><strong>Услуга:</strong> Уборка квартиры</p>
+                    <p class="order-card__field"><strong>Адрес:</strong> ул. Лесная, 10</p>
+                    <p class="order-card__field"><strong>Площадь:</strong> 55 м²</p>
+                    <p class="order-card__field"><strong>Дата:</strong> 15.11.2026</p>
+                    <p class="order-card__field"><strong>Время:</strong> 10:00</p>
+                </article>
+
+                <article class="order-card">
+                    <div class="order-card__heading">
+                        <h2 class="order-card__title">Заявка №1002</h2>
+                        <span class="status status--work">В работе</span>
+                    </div>
+                    <p class="order-card__field"><strong>Услуга:</strong> Генеральная уборка</p>
+                    <p class="order-card__field"><strong>Адрес:</strong> ул. Садовая, 5</p>
+                    <p class="order-card__field"><strong>Площадь:</strong> 72 м²</p>
+                    <p class="order-card__field"><strong>Дата:</strong> 16.11.2026</p>
+                    <p class="order-card__field"><strong>Время:</strong> 12:00</p>
+                </article>
+
+                <article class="order-card">
+                    <div class="order-card__heading">
+                        <h2 class="order-card__title">Заявка №1003</h2>
+                        <span class="status status--done">Выполнена</span>
+                    </div>
+                    <p class="order-card__field"><strong>Услуга:</strong> Уборка дома</p>
+                    <p class="order-card__field"><strong>Адрес:</strong> ул. Полевая, 21</p>
+                    <p class="order-card__field"><strong>Площадь:</strong> 110 м²</p>
+                    <p class="order-card__field"><strong>Дата:</strong> 10.11.2026</p>
+                    <p class="order-card__field"><strong>Время:</strong> 09:00</p>
+
+                    <form class="form order-card__review" method="post" action="">
+                        <div class="form__group">
+                            <label class="form__label" for="review-1003">Ваш отзыв</label>
+                            <textarea
+                                class="form__input form__input--textarea"
+                                id="review-1003"
+                                name="review"
+                                rows="3"
+                                placeholder="Расскажите, как прошла уборка"></textarea>
+                        </div>
+                        <button class="button button--small" type="submit">Оставить отзыв</button>
+                    </form>
+                </article>
+
+                <article class="order-card">
+                    <div class="order-card__heading">
+                        <h2 class="order-card__title">Заявка №1004</h2>
+                        <span class="status status--cancel">Отменена</span>
+                    </div>
+                    <p class="order-card__field"><strong>Услуга:</strong> Уборка офиса</p>
+                    <p class="order-card__field"><strong>Адрес:</strong> пр. Центральный, 8</p>
+                    <p class="order-card__field"><strong>Площадь:</strong> 90 м²</p>
+                    <p class="order-card__field"><strong>Дата:</strong> 12.11.2026</p>
+                    <p class="order-card__field"><strong>Время:</strong> 14:00</p>
+                    <p class="order-card__reason">
+                        <strong>Причина отмены:</strong> Клиент попросил отменить заказ.
+                    </p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__logo" href="index.html">Clear House</a>
+        <p class="footer__text">Клининговый сервис</p>
+        <p class="footer__text">Телефон: +7 (900) 000-00-00</p>
+        <p class="footer__text">Email: info@clearhouse.example</p>
+        <p class="footer__copyright">© 2026 Clear House. Все права защищены.</p>
+    </footer>
+</body>
+</html> required
