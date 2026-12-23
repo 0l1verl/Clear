@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новая заявка | Clear House</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <a class="header__logo" href="index.html">Clear House</a>
+
+        <nav class="header__nav" aria-label="Основная навигация">
+            <a class="header__link" href="index.html">Главная</a>
+            <a class="header__link" href="register.html">Регистрация</a>
+            <a class="header__link" href="login.html">Вход</a>
+            <a class="header__link" href="orders.html">Мои заявки</a>
+            <a class="header__link header__link--active" href="create.html">Новая заявка</a>
+            <a class="header__link" href="admin.html">Администратор</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="request">
+            <h1 class="request__title">Оформить уборку</h1>
+            <p class="request__text">
+                Заполните форму, и мы подготовим вашу заявку.
+            </p>
+
+            <form class="form" method="post" action="">
+                <div class="form__group">
+                    <label class="form__label" for="cleaning-type">Тип уборки</label>
+                    <select class="form__input" id="cleaning-type" name="cleaning-type" required>
+                        <option value="">Выберите услугу</option>
+                        <option value="apartment">Уборка квартиры</option>
+                        <option value="office">Уборка офиса</option>
+                        <option value="house">Уборка дома</option>
+                        <option value="general">Генеральная уборка</option>
+                    </select>
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="request-address">Адрес уборки</label>
+                    <input
+                        class="form__input"
+                        id="request-address"
+                        name="address"
+                        type="text"
+                        placeholder="Улица, дом, квартира"
+                        required
+                    >
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="request-area">Площадь помещения, м²</label>
+                    <input
+                        class="form__input"
+                        id="request-area"
+                        name="area"
+                        type="number"
+                        min="1"
+                        max="10000"
+                        placeholder="Например, 65"
+                        required
+                    >
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="request-date">Дата уборки</label>
+                    <input
+                        class="form__input"
+                        id="request-date"
+                        name="date"
+                        type="date"
+                        required
+                    >
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="request-time">Удобное время</label>
+                    <input
+                        class="form__input"
+                        id="request-time"
+                        name="time"
+                        type="time"
+                        required
+                    >
+                </div>
+
+                <div class="form__group">
+                    <label class="form__label" for="request-phone">Контактный телефон</label>
+                    <input
+                        class="form__input"
+                        id="request-phone"
+                        name="phone"
+                        type="tel"
+                        placeholder="+7(999)-123-45-67"
+                        pattern="\+7\([0-9]{3}\)-[0-9]{3}-[0-9]{2}-[0-9]{2}"
+                        required
+                    ></div>
+
+                <div class="form__group">
+                    <label class="form__label" for="request-comment">Дополнительные пожелания</label>
+                    <textarea
+                        class="form__input form__input--textarea"
+                        id="request-comment"
+                        name="comment"
+                        rows="4"
+                        placeholder="Например, обратить внимание на окна"
+                    ></textarea>
+                </div>
+
+                <button class="button" type="submit">Отправить заявку</button>
+
+                <p class="form__note">
+                    <a class="form__link" href="orders.html">Назад к моим заявкам</a>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__logo" href="index.html">Clear House</a>
+        <p class="footer__text">Клининговый сервис</p>
+        <p class="footer__text">Телефон: +7 (900) 000-00-00</p>
+        <p class="footer__text">Email: info@clearhouse.example</p>
+        <p class="footer__copyright">© 2026 Clear House. Все права защищены.</p>
+    </footer>
+</body>
+</html>
