@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Администратор | Clear House</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <a class="header__logo" href="index.html">Clear House</a>
+
+        <nav class="header__nav" aria-label="Основная навигация">
+            <a class="header__link" href="index.html">Главная</a>
+            <a class="header__link" href="register.html">Регистрация</a>
+            <a class="header__link" href="login.html">Вход</a>
+            <a class="header__link" href="orders.html">Мои заявки</a>
+            <a class="header__link" href="create.html">Новая заявка</a>
+            <a class="header__link header__link--active" href="admin.html">Администратор</a>
+        </nav>
+    </header>
+
+    <main class="main">
+        <section class="admin">
+            <h1 class="admin__title">Все заявки</h1>
+            <p class="admin__text">Просмотр заявок и управление их статусами.</p>
+
+            <form class="admin__filter" method="get" action="">
+                <div class="form__group">
+                    <label class="form__label" for="status-filter">Фильтр по статусу</label>
+                    <select class="form__input" id="status-filter" name="status">
+                        <option value="all">Все статусы</option>
+                        <option value="new">Новая</option>
+                        <option value="work">В работе</option>
+                        <option value="done">Выполнена</option>
+                        <option value="cancel">Отменена</option>
+                    </select>
+                </div>
+                <button class="button" type="submit">Показать</button>
+            </form>
+
+            <div class="admin__table-wrap">
+                <table class="admin__table">
+                    <thead>
+                        <tr>
+                            <th scope="col">№</th>
+                            <th scope="col">Клиент</th>
+                            <th scope="col">Телефон</th>
+                            <th scope="col">Услуга</th>
+                            <th scope="col">Адрес</th>
+                            <th scope="col">Площадь</th>
+                            <th scope="col">Дата</th>
+                            <th scope="col">Время</th>
+                            <th scope="col">Статус и действия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1001</td>
+                            <td>Анна Смирнова</td>
+                            <td>+7(900)-111-11-11</td>
+                            <td>Уборка квартиры</td>
+                            <td>ул. Лесная, 10</td>
+                            <td>55 м²</td>
+                            <td>15.11.2026</td>
+                            <td>10:00</td>
+                            <td>
+                                <span class="status status--new">Новая</span>
+                                <form class="admin__action" method="post" action="">
+                                    <label class="form__label" for="status-1001">Новый статус</label>
+                                    <select class="form__input" id="status-1001" name="status-1001">
+                                        <option value="new">Новая</option>
+                                        <option value="work">В работе</option>
+                                        <option value="done">Выполнена</option>
+                                        <option value="cancel">Отменена</option>
+                                    </select>
+                                    <label class="form__label" for="reason-1001">Причина отмены</label>
+                                    <input class="form__input" id="reason-1001" name="reason-1001" type="text"
+                                        placeholder="Если отменена">
+                                    <button class="button button--small" type="submit">Сохранить</button>tton>
+                                </form>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a class="footer__logo" href="index.html">Clear House</a>
+        <p class="footer__text">Клининговый сервис</p>
+        <p class="footer__text">Телефон: +7 (900) 000-00-00</p>
+        <p class="footer__text">Email: info@clearhouse.example</p>
+        <p class="footer__copyright">© 2026 Clear House. Все права защищены.</p>
+    </footer>
+</body>
+
+</html>
+</form>
+</td>
+</tr>
+
+<tr>
+    <td>1002</td>
+    <td>Иван Петров</td>
+    <td>+7(900)-222-22-22</td>
+    <td>Уборка офиса</td>
+    <td>ул. Садовая, 5</td>
+    <td>90 м²</td>
+    <td>16.11.2026</td>
+    <td>12:00</td>
+    <td>
+        <span class="status status--work">В работе</span>
+        <form class="admin__action" method="post" action="">
+            <label class="form__label" for="status-1002">Новый статус</label>
+            <select class="form__input" id="status-1002" name="status-1002">
+                <option value="new">Новая</option>
+                <option value="work" selected>В работе</option>
+                <option value="done">Выполнена</option>
+                <option value="cancel">Отменена</option>
+            </select>
+            <label class="form__label" for="reason-1002">Причина отмены</label>
+            <input class="form__input" id="reason-1002" name="reason-1002" type="text" placeholder="Если отменена">
+            <button class="button button--small" type="submit">Сохранить</button>
+        </form>
+    </td>
+</tr>
+
+<tr>
+    <td>1003</td>
+    <td>Мария Иванова</td>
+    <td>+7(900)-333-33-33</td>
+    <td>Уборка дома</td>
+    <td>ул. Полевая, 21</td>
+    <td>110 м²</td>
+    <td>10.11.2026</td>
+    <td>09:00</td>
+    <td>
+        <span class="status status--done">Выполнена</span>
+        <form class="admin__action" method="post" action="">
+            <label class="form__label" for="status-1003">Новый статус</label>
+            <select class="form__input" id="status-1003" name="status-1003">
+                <option value="new">Новая</option>
+                <option value="work">В работе</option>
+                <option value="done" selected>Выполнена</option>
+                <option value="cancel">Отменена</option>
+            </select>
+            <label class="form__label" for="reason-1003">Причина отмены</label>
+            <input class="form__input" id="reason-1003" name="reason-1003" type="text" placeholder="Если отменена">
+            <button class="button button--small" type="submit">Сохранить</button>
+        </form>
+    </td>
+</tr>
+
+<tr>
+    <td>1004</td>
+    <td>Олег Соколов</td>
+    <td>+7(900)-444-44-44</td>
+    <td>Генеральная уборка</td>
+    <td>ул. Центральная, 8</td>
+    <td>72 м²</td>
+    <td>12.11.2026</td>
+    <td>14:00</td>
+    <td>
+        <span class="status status--cancel">Отменена</span>
+        <form class="admin__action" method="post" action="">
+            <label class="form__label" for="status-1004">Новый статус</label>
+            <select class="form__input" id="status-1004" name="status-1004">
+                <option value="new">Новая</option>
+                <option value="work">В работе</option>
+                <option value="done">Выполнена</option>
+                <option value="cancel" selected>Отменена</option>
+            </select>
+            <label class="form__label" for="reason-1004">Причина отмены</label>
+            <input class="form__input" id="reason-1004" name="reason-1004" type="text"
+                value="Отмена по просьбе клиента">
+            <button class="button button--small" type="submit">Сохранить</button>
+        </form>
+    </td>
+</tr>
+
+<tr>
+    <td>1005</td>
+    <td>Елена Кузнецова</td>
+    <td>+7(900)-555-55-55</td>
+    <td>Уборка квартиры</td>
+    <td>ул. Южная, 14</td>
+    <td>48 м²</td>
+    <td>18.11.2026</td>
+    <td>11:00</td>
+    <td>
+        <span class="status status--new">Новая</span>
+        <form class="admin__action" method="post" action="">
+            <label class="form__label" for="status-1005">Новый статус</label>
+            <select class="form__input" id="status-1005" name="status-1005">
+                <option value="new">Новая</option>
+                <option value="work">В работе</option>
+                <option value="done">Выполнена</option>
+                <option value="cancel">Отменена</option>
+            </select>
+            <label class="form__label" for="reason-1005">Причина отмены</label>
+            <input class="form__input" id="reason-1005" name="reason-1005" type="text" placeholder="Если отменена">
+            <button class="button button--small" type="submit">Сохранить</button>
+        </form>
+    </td>
+</tr>
+
+<tr>
+    <td>1006</td>
+    <td>Дмитрий Волков</td>
+    <td>+7(900)-666-66-66</td>
+    <td>Уборка офиса</td>
+    <td>пр. Мира, 3</td>
+    <td>130 м²</td>
+    <td>19.11.2026</td>
+    <td>15:00</td>
+    <td>
+        <span class="status status--work">В работе</span>
+        <form class="admin__action" method="post" action="">
+            <label class="form__label" for="status-1006">Новый статус</label>
+            <select class="form__input" id="status-1006" name="status-1006">
+                <option value="new">Новая</option>
+                <option value="work" selected>В работе</option>
+                <option value="done">Выполнена</option>
+                <option value="cancel">Отменена</option>
+            </select>
+            <label class="form__label" for="reason-1006">Причина отмены</label>
+            <input class="form__input" id="reason-1006" name="reason-1006" type="text" placeholder="Если отменена">
+            <button class="button button--small" type="submit">Сохранить</bu
